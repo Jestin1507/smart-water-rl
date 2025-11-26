@@ -1,20 +1,32 @@
-# Smart Water Distribution — RL (Algorithms-only)
+# Smart Water Distribution — Reinforcement Learning
 
-This project demonstrates Reinforcement Learning algorithms applied to a two-tank water distribution environment.
-It is an algorithms-only Streamlit demo: Dynamic Programming (DP), Monte Carlo, TD, SARSA, Q-Learning, and exploration experiments.
+### 🔗 Live App  
+https://smart-water-rl-zxblhp35hh7gdhbpphbbcz.streamlit.app/
 
-## Setup (VS Code / Local)
+This project demonstrates a reinforcement-learning-based water distribution system using classical RL algorithms (Dynamic Programming, MC, TD, Q-learning).  
+The Streamlit app provides simulations, policy visualizations, and exploration comparisons.
 
-1. Create and activate a virtual environment:
-   - Windows (PowerShell):
-     ```
-     python -m venv .venv
-     .\.venv\Scripts\Activate.ps1
-     ```
-   - macOS / Linux:
-     ```
-     python3 -m venv .venv
-     source .venv/bin/activate
-     ```
+---
 
-2. Install dependencies:
+## 📁 Project Structure
+
+smart-water-rl/
+│── app.py
+│── water_env.py
+│── algorithm_utils.py
+│── requirements.txt
+│── README.md
+
+
+---
+
+## ▶️ Run Locally
+```bash
+git clone https://github.com/Jestin1507/smart-water-rl.git
+cd smart-water-rl
+python -m venv .venv
+.venv\Scripts\activate      # Windows
+pip install -r requirements.txt
+streamlit run app.py
+
+
